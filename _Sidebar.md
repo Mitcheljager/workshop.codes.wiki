@@ -1,4 +1,4 @@
 - [Local Development](https://github.com/EloHellEsports/workshop.codes/wiki/Local-Development)
-  - Setup [COMING SOON]
+  - [Setup](https://github.com/EloHellEsports/workshop.codes/wiki/Local-Development:-Setup)
 - Testing [COMING SOON]
   - [Behavior Testing](https://github.com/EloHellEsports/workshop.codes/wiki/Behavior-Testing)
