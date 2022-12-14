@@ -42,4 +42,5 @@ Alternatively, running `ruby bin/webpack-dev-server` should circumvent any file 
 # Potential next steps
 Congratulations on (hopefully) deploying a local clone of Workshop.codes!
 
-To further enable/configure parts of the site, consider setting some [Environment variables]() (COMING SOON). To begin testing your local clone, see the [Testing frontpage]() (COMING SOON).
+- To further enable/configure parts of the site, consider setting some [Environment variables]() (COMING SOON). To begin testing your local clone, see the [Testing frontpage]() (COMING SOON).
+- If you've installed Elasticsearch, set the `BONSAI_URL` to any random string, and run `bundle exec rails create_search_indexes` to generate the search indexes that the search function relies on.
