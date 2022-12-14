@@ -12,7 +12,7 @@ See the [Testing frontpage]() (COMING SOON) for information on testing dependenc
   - (Optional): Configure Bundler to ignore production gems via `bundle config set without production`
   - (Optional): Configure Bundler to save gems to a folder within repository directory via `bundle config set path vendor/bundle`
 6. (Optional) Install Rake. Running `gem install rake` after installing Ruby should accomplish this.
-  - [Rake](https://ruby.github.io/rake/) is a task runner which will enable the developer
+  - [Rake](https://ruby.github.io/rake/) is a task runner which will enable the developer to run certain tasks such as generating fake data.
 
 # Clone the repository
 This should be a familiar step for experienced developers. If not, we all start somewhere, and that's nothing to be ashamed of! However, Workshop.codes may not be the best project for a first-time developer, though, in the words of Matthew Mercer, "you can certainly try."
