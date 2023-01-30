@@ -17,7 +17,7 @@ See the [Testing frontpage]() (COMING SOON) for information on testing dependenc
 # Clone the repository
 This should be a familiar step for experienced developers. If not, we all start somewhere, and that's nothing to be ashamed of! However, Workshop.codes may not be the best project for a first-time developer; though, in the words of Matthew Mercer, "you can certainly try."
 
-As a reminder, creating a fork is necessary to enable you to have push permissions to a GitHub repository, which is itself a necessary prerequisite for opening a GitHub pull request. More information on how to perform a standard "fork and pull request" workflow can be found via this [wonderful Gist by Chaser324](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
+As a reminder, creating a fork is necessary to enable you to have push permissions to a GitHub repository, which is itself a necessary prerequisite for opening a GitHub pull request. More information on how to perform a standard "fork and pull request" workflow can be found via this [wonderful Gist by Chaser324](https://gist.github.com/Chaser324/ce0505fbed06b947d962).
 
 # Post-clone setup
 *Note:* All commands should be run in the newly-cloned project directory (i.e. `workshop.codes`)
