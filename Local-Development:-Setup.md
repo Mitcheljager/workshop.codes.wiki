@@ -15,9 +15,9 @@ See the [Testing frontpage]() (COMING SOON) for information on testing dependenc
   - [Rake](https://ruby.github.io/rake/) is a task runner which will enable the developer to run certain tasks such as generating fake data.
 
 # Clone the repository
-This should be a familiar step for experienced developers. If not, we all start somewhere, and that's nothing to be ashamed of! However, Workshop.codes may not be the best project for a first-time developer, though, in the words of Matthew Mercer, "you can certainly try."
+This should be a familiar step for experienced developers. If not, we all start somewhere, and that's nothing to be ashamed of! However, Workshop.codes may not be the best project for a first-time developer; though, in the words of Matthew Mercer, "you can certainly try."
 
-As a reminder, creating a fork is necessary to enable you to have push permissions, a necessary prerequisite for opening a GitHub pull request.
+As a reminder, creating a fork is necessary to enable you to have push permissions to a GitHub repository, which is itself a necessary prerequisite for opening a GitHub pull request. More information on how to perform a standard "fork and pull request" workflow can be found via this [wonderful Gist by Chaser324](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
 
 # Post-clone setup
 *Note:* All commands should be run in the newly-cloned project directory (i.e. `workshop.codes`)
