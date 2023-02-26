@@ -23,7 +23,7 @@ As a reminder, creating a fork is necessary to enable you to have push permissio
 *Note:* All commands should be run in the newly-cloned project directory (i.e. `workshop.codes`)
 1. Run `bundle install` to install all Ruby dependencies listed in `Gemfile`
 2. Run `yarn install` to install all JavaScript dependencies listed in `package.json` and specified in `yarn.lock`.
-3. Run `bundle rails db:setup` to initialize your databases. Please note that this will generate a significant amount of seed data, and may take some time to complete. If you prefer not to seed your database, run `bundle rails db:create db:schema:load` instead.
+3. Run `bundle exec rails db:setup` to initialize your databases. Please note that this will generate a significant amount of seed data, and may take some time to complete. If you prefer not to seed your database, run `bundle exec rails db:create db:schema:load` instead.
 
 # Smoke check
 At this point, you should now be able to run `bundle exec rails s`, then, in a separate terminal window, run `./bin/webpack-dev-server`. If all goes well, you should now be able to visit `localhost:3000` in your browser and see a local copy of Workshop.codes running!
