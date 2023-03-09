@@ -33,9 +33,9 @@ At this point, you should now be able to run `bundle exec rails s`, then, in a s
 
 ### Common problems
 #### `bash: ./bin/webpack-dev-server: Permission denied`
-Check file permissions on `bin/webpack-dev-server` and ensure that the file has execute permissions. On Linux, checking the file permissions can be done with `ls bin/webpack-dev-server`, and modifying the file permissions to allow execution can be done with `chmod u+x bin/webpack-dev-server`. (**WARNING:** `chmod` is a potentially dangerous command, as it can allow attackers to read, write, or execute files they otherwise could not. Use `chmod` only on files you trust, and always with caution.)
+Try running the Webpack Dev Server with Ruby instead via `ruby bin/webpack-dev-server`.
 
-Alternatively, running `ruby bin/webpack-dev-server` should circumvent any file permission problems.
+If absolutely necessary, modifying the file permissions to allow direct execution can be done with `chmod u+x bin/webpack-dev-server`. **WARNING:** `chmod` is a potentially dangerous command, as it can allow attackers to read, write, or execute files they otherwise could not. Use `chmod` only on files you trust, and always with caution.
 
 #### Can't connect to `localhost:3000` using WSL
 - Check the output of `bundle exec rails s` and see if a different port was used.
