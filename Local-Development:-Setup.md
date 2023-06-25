@@ -5,6 +5,7 @@ See the [Testing frontpage]() (COMING SOON) for information on testing dependenc
 
 ## Pre-flight notes
 - If you decide to use Windows Subsystem for Linux, please note that write-performance to the main Windows filesystem (e.g. `/mnt/c`) is **MUCH SLOWER** than writing to a folder contained with the WSL filesystem (e.g. `/home/user/projects`) (see [this WSL issue](https://github.com/microsoft/WSL/issues/4197#issuecomment-604592340) for more details). Therefore, make sure you are setting up the project under a WSL-controlled directory, especially during [cloning of the repository](#clone-the-repository) and subsequent steps.
+- The most up-to-date instructions for setting up Rails can be found on [this page at guides.rubyonrails.org](https://guides.rubyonrails.org/getting_started.html).
 
 ## Pre-clone setup
 1. Ensure Ruby 3.0 is installed. You may want to use a Ruby version manager such as [RVM](https://rvm.io/) to install Ruby if you intend to use multiple Ruby versions on your machine. Otherwise, installing directly via your preferred package manager or <https://rubyinstaller.org/downloads/> should work as well.
