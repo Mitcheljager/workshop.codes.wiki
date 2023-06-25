@@ -1,5 +1,5 @@
 ## Overview
-Workshop.codes runs on Ruby on Rails. Database is provided by PostgreSQL in production, with support for SQLite3 as a development/testing database. Search relies on Elasticsearch, which is provided by Bonsai in production. Some front-end code is created with Svelte, and all JavaScript code is packed by Webpacker.
+Workshop.codes runs on Ruby on Rails. Database is provided by PostgreSQL in production, with support for SQLite as a development/testing database. Search relies on Elasticsearch, which is provided by Bonsai in production. Some front-end code is created with Svelte, and all JavaScript code is packed by Webpacker.
 
 See the [Testing frontpage]() (COMING SOON) for information on testing dependencies.
 
@@ -9,7 +9,7 @@ See the [Testing frontpage]() (COMING SOON) for information on testing dependenc
 ## Pre-clone setup
 1. Ensure Ruby 3.0 is installed. You may want to use a Ruby version manager such as [RVM](https://rvm.io/) to install Ruby if you intend to use multiple Ruby versions on your machine. Otherwise, installing directly via your preferred package manager or <https://rubyinstaller.org/downloads/> should work as well.
 2. Ensure Yarn is installed. Instructions can be found at <https://yarnpkg.com/getting-started/install>. Please note we are using Yarn 1 as of the current point in time.
-3. Install either SQLite3 (recommended) or PostgreSQL. If you choose PostgreSQL, you will need to modify `config/database.yml` after cloning to utilize PostgreSQL in development and testing.
+3. Install either SQLite (recommended) or PostgreSQL. If you choose PostgreSQL, you will need to modify `config/database.yml` after cloning to utilize PostgreSQL in development and testing.
 4. (Optional) Install Elasticsearch (see <https://www.elastic.co/downloads/elasticsearch> for downloads and instructions for your system).
 5. Install Bundler. Running `gem install bundler` after installing Ruby should accomplish this.
   - (Optional): Configure Bundler to ignore production gems via `bundle config set without production`
