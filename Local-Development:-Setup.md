@@ -11,12 +11,15 @@ See the [Testing frontpage]() (COMING SOON) for information on testing dependenc
 1. Ensure Ruby 3.0 is installed. You may want to use a Ruby version manager such as [RVM](https://rvm.io/) to install Ruby if you intend to use multiple Ruby versions on your machine. Otherwise, installing directly via your preferred package manager or <https://rubyinstaller.org/downloads/> should work as well.
 2. Ensure Yarn is installed. Instructions can be found at <https://yarnpkg.com/getting-started/install>. Please note we are using Yarn 1 as of the current point in time.
 3. Install either SQLite (recommended) or PostgreSQL. If you choose PostgreSQL, you will need to modify `config/database.yml` after cloning to utilize PostgreSQL in development and testing.
+    - Note that SQLite may be installed as part of installing Rails itself in [Post-clone setup](#post-clone-setup).
 4. (Optional) Install Elasticsearch (see <https://www.elastic.co/downloads/elasticsearch> for downloads and instructions for your system).
 5. Install Bundler. Running `gem install bundler` after installing Ruby should accomplish this.
-  - (Optional): Configure Bundler to ignore production gems via `bundle config set without production`
-  - (Optional): Configure Bundler to save gems to a folder within repository directory via `bundle config set path vendor/bundle`
+    - (Optional): Configure Bundler to ignore production gems via `bundle config set without production`
+    - (Optional): Configure Bundler to save gems to a folder within repository directory via `bundle config set path vendor/bundle`
 6. (Optional) Install Rake. Running `gem install rake` after installing Ruby should accomplish this.
-  - [Rake](https://ruby.github.io/rake/) is a task runner which will enable the developer to run certain tasks such as generating fake data.
+    - [Rake](https://ruby.github.io/rake/) is a task runner which will enable the developer to run certain tasks such as generating fake data.
+7. Install [Imagemagick](https://imagemagick.org/) to enable Workshop.codes to perform image processing.
+    - Note that some platforms may also need to install cwebp to handle WebP files.
 
 ## Clone the repository
 This should be a familiar step for experienced developers. If not, we all start somewhere, and that's nothing to be ashamed of! However, Workshop.codes may not be the best project for a first-time developer; though, in the words of Matthew Mercer, "you can certainly try."
