@@ -1,7 +1,7 @@
 ## Overview
 Workshop.codes runs on Ruby on Rails. Database is provided by PostgreSQL in production, with support for SQLite as a development/testing database. Search relies on Elasticsearch, which is provided by Bonsai in production. Some front-end code is created with Svelte, and all JavaScript code is packaged via Vite.
 
-See the [Testing frontpage]() (COMING SOON) for information on testing dependencies.
+See the [Testing frontpage](https://github.com/Mitcheljager/workshop.codes/wiki/Testing) for information on testing dependencies.
 
 ## Pre-flight notes
 - If you decide to use Windows Subsystem for Linux, please note that write-performance to the main Windows filesystem (e.g. `/mnt/c`) is **MUCH SLOWER** than writing to a folder contained with the WSL filesystem (e.g. `/home/user/projects`) (see [this WSL issue](https://github.com/microsoft/WSL/issues/4197#issuecomment-604592340) for more details). Therefore, make sure you are setting up the project under a WSL-controlled directory, especially during [cloning of the repository](#clone-the-repository) and subsequent steps.
