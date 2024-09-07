@@ -1,5 +1,5 @@
 ## Overview
-Workshop.codes runs on Ruby on Rails. Database is provided by PostgreSQL in production, with support for SQLite as a development/testing database. Search relies on Elasticsearch, which is provided by Bonsai in production. Some front-end code is created with Svelte, and all JavaScript code is packed by Webpacker.
+Workshop.codes runs on Ruby on Rails. Database is provided by PostgreSQL in production, with support for SQLite as a development/testing database. Search relies on Elasticsearch, which is provided by Bonsai in production. Some front-end code is created with Svelte, and all JavaScript code is packaged via Vite.
 
 See the [Testing frontpage]() (COMING SOON) for information on testing dependencies.
 
